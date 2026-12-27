@@ -43,12 +43,31 @@ $$\text{Effective Street-Side Luminance (nits)} = \text{LED Rated Luminance} \ti
 | **83mm Profile-Aluminum Solid DOOH (`Eco Pro`)** | **22.5 kg/m²** *(vs. 50 kg/m² steel)* | `0%` (Opaque IP65 Front/Rear) | `6,000–10,000 nits` *(P2.97: 5,000–5,500)* • `3,840Hz` std (`7,680Hz` opt) | `-30°C to +70°C` Zero HVAC • `270 W/m²` std / `160–210 W/m²` common-cathode |
 | **Flexible Wire-Tensioned Facade Mesh (`BD Series`)** | **3.2 – 3.8 kg/m²** (17mm thin) | **65% – 79%** | `1,000–8,000 nits` IP66 (`>=100,000h`) | Passive wind pass-through; `500×10 px (12.5m)` P25 string |
 | **Rigid Extruded Aluminum Grille (`BG Series`)** | **1.0 – 5.5 kg/m²** | **74% – >78%** (`BG2560d-A: 640 px/m²`) | `6,000–8,000 nits` IP66 | Level-12 typhoon wind permeability, 60s single-bar swap |
-| **Pitch-Side Stadium Perimeter (`PeriPro 1600×900mm`)** | **45 kg / cabinet** (`1.44 m²`) | `0%` (Soft Silicone Mask + Top Pad) | `6,000–6,500+ nits` • `3,840Hz` std / `7,680Hz` TV broadcast opt | `90°–115°` 6-gear rear tilt bracket + 5s emergency escape gate |
+| **Pitch-Side Stadium Perimeter (`PeriPro 1600×900mm`)** | **45 kg / cabinet** (`1.44 m²`) | `0%` (Soft Silicone Mask + Top Pad) | `6,000–6,500+ nits` • `3,840Hz` std (`7,680Hz` TV broadcast opt) | `90°–115°` 6-gear rear tilt bracket + 5s emergency escape gate |
 
 ### Reference Engineering Specification Sheets
 - **No-AC Outdoor Aluminum DOOH:** [YUCHIP Eco Pro Outdoor LED Video Wall](https://www.yuchip-led.com/eco-pro-series-led-screen/) | [Outdoor Digital Billboard Wholesale Benchmarks](https://viboled.com/digital-billboard-manufacturers-us/)
 - **Skyscraper Mesh & Grille Facades:** [YUCHIP BD Series LED Mesh](https://www.yuchip-led.com/led-mesh-display-bd-series/) | [YUCHIP BG Series LED Grille](https://www.yuchip-led.com/led-grille-screen-bg-series/) | [ViboLED Mesh Curtain](https://viboled.com/led-mesh-curtain/)
 - **Stadium, Touring Stage & Curved Soft Modules:** [YUCHIP PeriPro Stadium Perimeter](https://www.yuchip-led.com/perimeter-led-screen-peri-pro-series/) | [YUCHIP hX Touring Rental Panels](https://www.yuchip-led.com/hx-rental-led-display/) | [240×120mm & 320×160mm Flexible Soft LED Modules](https://www.yuchip-led.com/flexible-led-screen-diy/)
+
+---
+
+## 4. 0.47 kg/m² Aerial UAV, Tethered Aerostat & Glass-Dome Atrium Mesh Payload Reference
+
+Bare flexible flying LED mesh weighs **0.47 kg/m²** net (**0.90 kg/m²** flight-rigged with carbon/aluminum suspension bar + **1.5 kg** isolated `18650` battery/ViPlex wireless sender pod), delivering **>80%–88%** wind/daylight permeability and optional **4,500–5,500+ nit** AC high-brightness customization for sunlit glass-dome department store atriums.
+
+| Deployment Platform | Screen Area & Total Payload | Applicable Regulatory Framework |
+| :--- | :---: | :--- |
+| **Sub-55 lb Compact UAV** | `2×3 m = 6 m²`, `6.9 kg` total payload | US `14 CFR Part 107` (`<24.9 kg` total takeoff) |
+| **Heavy-Lift Single/Multi-UAV & Roof-Cleaning UAV Night Ad Rig** | `3×6 m` to `5×15 m`, `17.7–73.5 kg` | US `49 U.S.C. § 44807` Exemption + `Part 91 COA` / EU `EASA SORA` (dual emergency quick-release) |
+| **Ground-Tethered Hot-Air Balloon / Helium Aerostat** | `18–32 m²`, `4–12+ hr` continuous hover | US `14 CFR Part 101 Subpart B` Moored Balloons |
+| **Indoor Domed Stadium Halftime & Sunlit Glass-Dome Mall Atrium** | `15–120 m²`, custom `5,500 nits` AC | Non-NAS Indoor Venue Rigging (`0` FAA flight waiver required) |
+
+- **Aerial & Atrium Mesh Engineering References:**
+  - [YUCHIP Drone & Flying LED Screen (0.47 kg/m² Aerial & Atrium Mesh)](https://www.yuchip-led.com/flying-led-screen/)
+  - [ViboLED Flight-Ready Drone LED Mesh Wholesale Kits](https://viboled.com/drone-flying-led-screen/)
+  - [UAV Payload, 18650 Battery & FAA 44807 Engineering Guide](https://viboled.com/drone-led-screen/)
+  - [Drone LED Billboard vs. 300-Drone Swarm & Tethered Balloon ROI](https://viboled.com/drone-billboard/)
 
 ---
 
