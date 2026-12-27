@@ -71,6 +71,13 @@ Bare flexible flying LED mesh weighs **0.47 kg/m²** net (**0.90 kg/m²** flight
 
 ---
 
+- **Section 4 — 2-Fold (180° Bi-Fold) Flight-Case LED Poster Splicing & Native 16:9 Resolution Matrix:**
+  - [YUCHIP 3-Platform 2-Fold GOB/COB Rental LED Posters (600×2025 / 640×1920 / 1000×2000mm)](https://www.yuchip-led.com/foldable-led-poster/)
+  - [ViboLED 2-Fold Flight-Case Event Rental LED Poster Kits](https://viboled.com/foldable-led-poster-screen/)
+  - [Rental LED Cabinet Wall vs. 2-Fold Cascadable LED Poster TCO Guide](https://viboled.com/led-wall-vs-led-poster/)
+
+---
+
 ## License
 
 MIT License — Open engineering reference for global AV consultants, architects, and MEP engineers.
