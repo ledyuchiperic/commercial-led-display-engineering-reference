@@ -78,6 +78,12 @@ Bare flexible flying LED mesh weighs **0.47 kg/m²** net (**0.90 kg/m²** flight
 
 ---
 
+- **Section 5 — Middle East / UAE 50°C+ Ambient Outdoor Thermal Derating & Sharjah/Dubai Physical Showroom Pitch Verification (`Office 116, Sharjah Islamic Bank Building, 20–25 mins from Dubai DXB Airport`):**
+  - [YUCHIP UAE LED Screen Showroom & 50°C+ Engineering Hub](https://www.yuchip-led.com/uae/)
+  - [225m² Dubai Atrium P2.5 Flexible LED Case Study](https://www.yuchip-led.com/p2-5-flexible-led-display-dubai/)
+
+---
+
 ## License
 
 MIT License — Open engineering reference for global AV consultants, architects, and MEP engineers.
